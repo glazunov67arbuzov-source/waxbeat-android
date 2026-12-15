@@ -167,7 +167,7 @@
             </button>
             <div>
               <div class="text-base sm:text-lg font-black tracking-wide leading-none" data-i18n="select_track">SELECT TRACK</div>
-              <div class="text-[10px] text-slate-400 font-semibold mt-0.5">楽曲選択</div>
+              <div class="text-[10px] text-slate-400 font-semibold mt-0.5" data-i18n="select_track_sub">ВЫБОР КОМПОЗИЦИИ</div>
             </div>
           </div>
 
@@ -176,7 +176,7 @@
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
               <div class="text-left leading-tight">
                 <div class="text-[11px] font-black" data-i18n="search_charts_btn">Поиск чартов</div>
-                <div class="text-[8px] font-semibold text-slate-600">ONLINE CHARTS</div>
+                <div class="text-[8px] font-semibold text-slate-600" data-i18n="search_charts_sub">ОНЛАЙН-КАТАЛОГ</div>
               </div>
             </button>
             <label title="Импорт .osz / .rbt" class="cursor-pointer p-2 rounded-xl bg-white/10 hover:bg-white/15 text-slate-200 transition">
@@ -191,16 +191,16 @@
           <!-- Search input -->
           <div class="relative">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input id="localFilterInput" type="search" placeholder="Поиск песен, артистов..."
+            <input id="localFilterInput" type="search" placeholder="Поиск песен, артистов..." data-i18n-placeholder="filter_placeholder"
               class="w-full pl-10 pr-4 py-2 rounded-xl bg-[#1A1D23]/90 border border-white/10 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-amber-400" />
           </div>
 
           <!-- Filter Tabs: ALL | LOCAL | DOWNLOADED | FAVORITES -->
           <div class="grid grid-cols-4 rounded-xl bg-[#1A1D23]/90 border border-white/10 overflow-hidden text-[11px] font-extrabold">
-            <button type="button" data-lib-filter="all" class="lib-filter-btn py-2 border-b-2 border-amber-400 text-amber-400">ALL</button>
-            <button type="button" data-lib-filter="local" class="lib-filter-btn py-2 border-b-2 border-transparent text-slate-400 hover:text-white">LOCAL</button>
-            <button type="button" data-lib-filter="downloaded" class="lib-filter-btn py-2 border-b-2 border-transparent text-slate-400 hover:text-white">DOWNLOADED</button>
-            <button type="button" data-lib-filter="favorites" class="lib-filter-btn py-2 border-b-2 border-transparent text-slate-400 hover:text-white">FAVORITES ★</button>
+            <button type="button" data-lib-filter="all" class="lib-filter-btn py-2 border-b-2 border-amber-400 text-amber-400" data-i18n="tab_all">ВСЕ</button>
+            <button type="button" data-lib-filter="local" class="lib-filter-btn py-2 border-b-2 border-transparent text-slate-400 hover:text-white" data-i18n="tab_local">ЛОКАЛЬНЫЕ</button>
+            <button type="button" data-lib-filter="downloaded" class="lib-filter-btn py-2 border-b-2 border-transparent text-slate-400 hover:text-white" data-i18n="tab_downloaded">СКАЧАННЫЕ</button>
+            <button type="button" data-lib-filter="favorites" class="lib-filter-btn py-2 border-b-2 border-transparent text-slate-400 hover:text-white" data-i18n="tab_fav">ИЗБРАННОЕ</button>
           </div>
 
           <!-- Track Cards -->
@@ -215,7 +215,7 @@
           </div>
 
           <form id="osuSearchForm" class="flex gap-1.5">
-            <input id="osuSearchInput" type="search" placeholder="Название песни, артист или ID..."
+            <input id="osuSearchInput" type="search" placeholder="Название песни, артист или ID..." data-i18n-placeholder="online_search_placeholder"
               class="flex-1 px-3.5 py-2.5 rounded-xl bg-[#1A1D23] border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-amber-400" />
             <button type="submit" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold transition shrink-0" data-i18n="find_btn">Найти</button>
           </form>
@@ -241,7 +241,7 @@
           </div>
           <button id="startBtn" type="button" class="rebeat-pill w-full py-3 rounded-full flex flex-col items-center justify-center">
             <div class="text-lg font-black tracking-wide leading-none" data-i18n="play_btn">▶ PLAY</div>
-            <div class="text-[9px] font-semibold text-slate-600 mt-1">スタート / START TRACK</div>
+            <div class="text-[9px] font-semibold text-slate-600 mt-1" data-i18n="play_btn_sub">НАЧАТЬ ИГРУ</div>
           </button>
           <div id="libraryCountFooter" class="text-center text-[10px] text-slate-400">WaxBeat v1.2 // 3 tracks</div>
         </div>
@@ -254,7 +254,7 @@
       <div class="relative z-10 w-full max-w-[620px] mx-auto h-full flex flex-col p-4 pt-5 gap-3">
         <div class="flex items-center justify-between pl-9 sm:pl-0">
           <button id="editorListBackBtn" type="button" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/15 text-xs font-bold" data-i18n="back_menu">← Меню</button>
-          <div class="text-sm font-extrabold tracking-wide">CHART EDITOR</div>
+          <div class="text-sm font-extrabold tracking-wide" data-i18n="menu_editor">РЕДАКТОР ЧАРТОВ</div>
           <button id="openNewChartModalBtn" type="button" class="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold" data-i18n="new_chart_btn">+ Новый чарт</button>
         </div>
         <div class="text-xs text-slate-400" data-i18n="editor_saved_hint">Ваши созданные и сохранённые чарты (IndexedDB):</div>
@@ -333,20 +333,20 @@
       <!-- Bottom Compact Tool Dock (leaves 100% width for timeline!) -->
       <div class="bg-[#181B21] border-t border-white/10 p-2 space-y-1.5 shrink-0">
         <div id="edFlickDirBox" class="hidden flex items-center justify-center gap-2 pb-1">
-          <span class="text-[10px] text-slate-400 font-bold">Направление:</span>
+          <span class="text-[10px] text-slate-400 font-bold" data-i18n="ed_dir_lbl">Направление:</span>
           <button type="button" data-ed-dir="left" class="ed-dir-btn px-3 py-1 rounded-lg bg-white/10 text-xs font-bold">←</button>
           <button type="button" data-ed-dir="down" class="ed-dir-btn px-3 py-1 rounded-lg bg-white/10 text-xs font-bold">↓</button>
           <button type="button" data-ed-dir="up" class="ed-dir-btn px-3 py-1 rounded-lg bg-white/10 text-xs font-bold">↑</button>
           <button type="button" data-ed-dir="right" class="ed-dir-btn px-3 py-1 rounded-lg bg-sky-500 text-slate-950 text-xs font-bold">→</button>
         </div>
         <div class="flex items-center gap-1.5 overflow-x-auto custom-scroll pb-0.5">
-          <button type="button" data-ed-tool="scroll" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-amber-300">Листать</button>
-          <button type="button" data-ed-tool="tap" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-sky-500/20 border-sky-400 text-white">● Тап</button>
-          <button type="button" data-ed-tool="long" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-slate-300">┃ Холд</button>
-          <button type="button" data-ed-tool="chain" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-slate-300">〰 Кривой</button>
-          <button type="button" data-ed-tool="mash" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-slate-300">★ Звезда</button>
-          <button type="button" data-ed-tool="flick" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-slate-300">➜ Стрелка</button>
-          <button type="button" data-ed-tool="erase" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-rose-300">✕ Удалить</button>
+          <button type="button" data-ed-tool="scroll" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-amber-300" data-i18n="ed_scroll">Листать</button>
+          <button type="button" data-ed-tool="tap" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-sky-500/20 border-sky-400 text-white" data-i18n="ed_tap">Тап</button>
+          <button type="button" data-ed-tool="long" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-slate-300" data-i18n="ed_long">Холд</button>
+          <button type="button" data-ed-tool="chain" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-slate-300" data-i18n="ed_chain">Кривой</button>
+          <button type="button" data-ed-tool="mash" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-slate-300" data-i18n="ed_mash">Звезда</button>
+          <button type="button" data-ed-tool="flick" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-slate-300" data-i18n="ed_flick">Стрелка</button>
+          <button type="button" data-ed-tool="erase" class="ed-tool-btn px-3 py-2 rounded-xl text-xs font-bold border shrink-0 bg-white/5 border-white/10 text-rose-300" data-i18n="ed_erase">Удалить</button>
           <button id="edUndoBtn" type="button" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/15 text-xs font-bold shrink-0">↶</button>
         </div>
       </div>
@@ -378,7 +378,7 @@
       <div class="relative z-10 w-full max-w-[540px] mx-auto flex flex-col gap-3 h-full">
         <div class="flex items-center justify-between pl-9 sm:pl-0">
           <button id="storyBackBtn" type="button" class="px-3 py-1.5 rounded-xl bg-white/10 text-xs font-bold" data-i18n="back_menu">← Меню</button>
-          <div class="text-sm font-extrabold tracking-wide">STORY // EPISODES</div>
+          <div class="text-sm font-extrabold tracking-wide" data-i18n="story_header">ИСТОРИЯ // ЭПИЗОДЫ</div>
           <div class="w-14"></div>
         </div>
         <div class="space-y-2.5 overflow-y-auto custom-scroll">
@@ -403,7 +403,7 @@
       <div class="relative z-10 w-full max-w-[540px] mx-auto flex flex-col gap-3 h-full">
         <div class="flex items-center justify-between pl-9 sm:pl-0">
           <button id="rankingBackBtn" type="button" class="px-3 py-1.5 rounded-xl bg-white/10 text-xs font-bold" data-i18n="back_menu">← Меню</button>
-          <div class="text-sm font-extrabold tracking-wide">RANKING // LEADERBOARDS</div>
+          <div class="text-sm font-extrabold tracking-wide" data-i18n="ranking_header">РЕЙТИНГ // ЛИДЕРЫ</div>
           <div class="w-14"></div>
         </div>
         <div id="rankingList" class="flex-1 overflow-y-auto custom-scroll space-y-2"></div>
@@ -420,12 +420,12 @@
 
         <div class="space-y-3 text-xs">
           <div>
-            <label class="block font-bold text-slate-300 mb-1" data-i18n="lang_lbl">Язык / Language</label>
-            <select id="languageSelect" class="w-full px-3 py-2 rounded-xl bg-[#121417] border border-white/15 text-white font-bold focus:outline-none focus:border-amber-400">
-              <option value="ru">Русский</option>
-              <option value="en">English</option>
-              <option value="ja">日本語</option>
-            </select>
+            <label class="block font-bold text-slate-300 mb-1.5" data-i18n="lang_lbl">Язык игры</label>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" data-lang-btn="ru" class="lang-choice-btn py-2 rounded-xl text-xs font-extrabold border transition">Русский</button>
+              <button type="button" data-lang-btn="en" class="lang-choice-btn py-2 rounded-xl text-xs font-extrabold border transition">English</button>
+              <button type="button" data-lang-btn="ja" class="lang-choice-btn py-2 rounded-xl text-xs font-extrabold border transition">日本語</button>
+            </div>
           </div>
 
           <div>
@@ -532,7 +532,7 @@
           <div id="resTitle" class="text-lg sm:text-xl font-black tracking-tight text-white uppercase truncate">HARMONIUM OVERTURE</div>
           <div class="flex items-center gap-2 mt-1.5">
             <span id="resDiffBadge" class="px-2 py-0.5 rounded bg-amber-500 text-slate-950 text-[10px] font-black uppercase">MASTER 14</span>
-            <span class="text-[11px] text-slate-300">楽曲リザルト / SONG RESULTS</span>
+            <span class="text-[11px] text-slate-300" data-i18n="res_subtitle">ИТОГИ ТРЕКА</span>
           </div>
           <div id="resComposer" class="text-[11px] text-slate-400 mt-1.5 truncate">Composer: WaxBeat Studio</div>
         </div>
@@ -540,12 +540,12 @@
         <div class="my-3">
           <div id="resRank" class="text-7xl font-black text-amber-400 leading-none tracking-tight" style="-webkit-text-stroke: 2px #FFFFFF;">S+</div>
           <div id="resScore" class="text-4xl font-extrabold text-white tracking-tight mt-1">985,420</div>
-          <div class="text-[10px] font-bold tracking-widest text-slate-400 uppercase">SCORE</div>
+          <div class="text-[10px] font-bold tracking-widest text-slate-400 uppercase" data-i18n="res_score_lbl">СЧЁТ</div>
 
           <div class="flex items-center gap-6 mt-3">
             <div>
               <div id="resAcc" class="text-xl font-extrabold text-white">99.18%</div>
-              <div class="text-[10px] font-bold tracking-wider text-slate-400">ACCURACY</div>
+              <div class="text-[10px] font-bold tracking-wider text-slate-400" data-i18n="res_acc_lbl">ТОЧНОСТЬ</div>
             </div>
             <div>
               <div id="resCombo" class="text-xl font-extrabold text-white">1,240</div>
@@ -579,12 +579,12 @@
 
         <div class="grid grid-cols-2 gap-3 mt-4">
           <button id="retryBtn" type="button" class="rebeat-pill py-3 px-4 rounded-full flex flex-col items-center justify-center">
-            <span class="text-base font-black leading-none">↻ RETRY</span>
-            <span class="text-[9px] font-semibold text-slate-600 mt-1">再挑戦</span>
+            <span class="text-base font-black leading-none" data-i18n="res_retry">ЗАНОВО</span>
+            <span class="text-[9px] font-semibold text-slate-600 mt-1" data-i18n="res_retry_sub">ПОПРОБОВАТЬ СНОВА</span>
           </button>
           <button id="backMenuBtn" type="button" class="rebeat-pill py-3 px-4 rounded-full flex flex-col items-center justify-center">
-            <span class="text-base font-black leading-none">→ NEXT</span>
-            <span class="text-[9px] font-semibold text-slate-600 mt-1">次へ / CONTINUE</span>
+            <span class="text-base font-black leading-none" data-i18n="res_next">ДАЛЕЕ</span>
+            <span class="text-[9px] font-semibold text-slate-600 mt-1" data-i18n="res_next_sub">ПРОДОЛЖИТЬ</span>
           </button>
         </div>
 
@@ -600,70 +600,103 @@
     // ==================== I18N DICTIONARY ====================
     const I18N = {
       ru: {
-        menu_play: 'PLAY', menu_play_sub: 'ВЫБОР МУЗЫКИ / 楽曲プレイ',
-        menu_editor: 'CHART EDITOR', menu_editor_sub: 'РЕДАКТОР ЧАРТОВ / 譜面エディタ',
-        menu_story: 'STORY', menu_story_sub: 'ЭПИЗОДЫ / ストーリー',
-        menu_ranking: 'RANKING', menu_ranking_sub: 'РЕЙТИНГ / ランキング',
-        menu_settings: 'SETTINGS', menu_settings_sub: 'НАСТРОЙКИ / 設定',
-        select_track: 'SELECT TRACK', search_charts_btn: 'Поиск чартов',
-        search_charts_title: 'Поиск чартов', back_to_tracks: '← К трекам',
-        find_btn: 'Найти', mirror_label: 'Источник:', play_btn: '▶ PLAY',
-        back_menu: '← Меню', new_chart_btn: '+ Новый чарт',
-        editor_saved_hint: 'Ваши созданные и сохранённые чарты (IndexedDB):',
+        menu_play: 'ИГРАТЬ', menu_play_sub: 'ВЫБОР МУЗЫКИ',
+        menu_editor: 'РЕДАКТОР ЧАРТОВ', menu_editor_sub: 'СОЗДАТЬ И ИЗМЕНИТЬ',
+        menu_story: 'ИСТОРИЯ', menu_story_sub: 'ЭПИЗОДЫ',
+        menu_ranking: 'РЕЙТИНГ', menu_ranking_sub: 'ТАБЛИЦА ЛИДЕРОВ',
+        menu_settings: 'НАСТРОЙКИ', menu_settings_sub: 'ПАРАМЕТРЫ ИГРЫ',
+        select_track: 'ВЫБОР ТРЕКА', select_track_sub: 'БИБЛИОТЕКА КОМПОЗИЦИЙ',
+        search_charts_btn: 'Поиск чартов', search_charts_sub: 'ОНЛАЙН-КАТАЛОГ',
+        search_charts_title: 'Поиск чартов', back_to_tracks: 'К списку',
+        find_btn: 'Найти', play_btn: 'ИГРАТЬ', play_btn_sub: 'ЗАПУСТИТЬ ТРЕК',
+        filter_placeholder: 'Поиск песен, артистов...', online_search_placeholder: 'Название песни, артист или ID...',
+        tab_all: 'ВСЕ', tab_local: 'ЛОКАЛЬНЫЕ', tab_downloaded: 'СКАЧАННЫЕ', tab_fav: 'ИЗБРАННОЕ',
+        back_menu: 'В меню', new_chart_btn: '+ Новый чарт',
+        editor_saved_hint: 'Ваши созданные и сохранённые чарты:',
         new_chart_title: 'Новый чарт', chart_name_lbl: 'Название чарта',
         music_lbl: 'Музыка (MP3 / OGG / WAV)', bg_media_lbl: 'Фон (Фото или Видео, необязательно)',
         create_open_editor: 'Создать и открыть редактор', save_btn: 'Сохранить',
-        settings_title: 'SETTINGS // НАСТРОЙКИ', lang_lbl: 'Язык игры / Language',
+        settings_title: 'НАСТРОЙКИ', lang_lbl: 'Язык игры',
         account_lbl: 'Имя аккаунта (автор чартов)', dim_lbl: 'Затемнение фона',
         speed_lbl: 'Скорость нот', music_vol_lbl: 'Громкость музыки',
-        sfx_vol_lbl: 'Громкость нажатий (SFX)', offset_lbl: 'Синхронизация (Offset)',
+        sfx_vol_lbl: 'Громкость нажатий', offset_lbl: 'Синхронизация',
         rbt_files_lbl: 'Файлы чартов (.rbt)', load_rbt: 'Загрузить .rbt', export_rbt: 'Экспорт .rbt',
-        skip_intro: 'Пропустить вступление', auto_play_lbl: 'Авто-режим (Бот)', auto_play_hint: 'Не засчитывается в рекорд', fullscreen_lbl: 'Полноэкранный режим', fullscreen_hint: 'Развернуть игру на весь экран', fs_enter: 'Включить', fs_exit: 'Выйти', done_btn: 'Готово', pause_title: 'Пауза', resume_btn: 'Продолжить',
-        restart_btn: 'Заново', settings_btn_short: 'Настройки', back_menu_plain: 'В меню'
+        skip_intro: 'Пропустить вступление', auto_play_lbl: 'Авто-режим (Бот)', auto_play_hint: 'Не засчитывается в рекорд',
+        done_btn: 'Готово', pause_title: 'Пауза', resume_btn: 'Продолжить',
+        restart_btn: 'Заново', settings_btn_short: 'Настройки', back_menu_plain: 'В меню',
+        story_header: 'ИСТОРИЯ // ЭПИЗОДЫ', ranking_header: 'РЕЙТИНГ // ЛИДЕРЫ',
+        ed_scroll: 'Листать', ed_tap: 'Тап', ed_long: 'Холд', ed_chain: 'Кривой', ed_mash: 'Звезда', ed_flick: 'Стрелка', ed_erase: 'Удалить', ed_dir_lbl: 'Направление:',
+        res_subtitle: 'ИТОГИ ТРЕКА', res_score_lbl: 'СЧЁТ', res_acc_lbl: 'ТОЧНОСТЬ',
+        res_retry: 'ЗАНОВО', res_retry_sub: 'ПОПРОБОВАТЬ СНОВА', res_next: 'ДАЛЕЕ', res_next_sub: 'ПРОДОЛЖИТЬ',
+        stage_clear: 'ЭТАП ПРОЙДЕН', auto_unranked: 'АВТО • НЕ В ЗАЧЁТ',
+        nothing_found: 'Ничего не найдено', notes_unit: 'нот', open_btn: 'Открыть',
+        auto_on: 'АВТО: ВКЛ', auto_off: 'АВТО: ВЫКЛ', artist_lbl: 'Автор'
       },
       en: {
-        menu_play: 'PLAY', menu_play_sub: 'SELECT MUSIC / 楽曲プレイ',
-        menu_editor: 'CHART EDITOR', menu_editor_sub: 'CREATE & EDIT / 譜面エディタ',
-        menu_story: 'STORY', menu_story_sub: 'EPISODES / ストーリー',
-        menu_ranking: 'RANKING', menu_ranking_sub: 'LEADERBOARDS / ランキング',
-        menu_settings: 'SETTINGS', menu_settings_sub: 'CONFIGURATION / 設定',
-        select_track: 'SELECT TRACK', search_charts_btn: 'Search Charts',
-        search_charts_title: 'Search Charts', back_to_tracks: '← Back to Tracks',
-        find_btn: 'Search', mirror_label: 'Source:', play_btn: '▶ PLAY',
-        back_menu: '← Menu', new_chart_btn: '+ New Chart',
-        editor_saved_hint: 'Your created and saved charts (IndexedDB):',
+        menu_play: 'PLAY', menu_play_sub: 'SELECT MUSIC',
+        menu_editor: 'CHART EDITOR', menu_editor_sub: 'CREATE & EDIT',
+        menu_story: 'STORY', menu_story_sub: 'EPISODES',
+        menu_ranking: 'RANKING', menu_ranking_sub: 'LEADERBOARDS',
+        menu_settings: 'SETTINGS', menu_settings_sub: 'CONFIGURATION',
+        select_track: 'SELECT TRACK', select_track_sub: 'SONG LIBRARY',
+        search_charts_btn: 'Search Charts', search_charts_sub: 'ONLINE CHARTS',
+        search_charts_title: 'Search Charts', back_to_tracks: 'Back',
+        find_btn: 'Search', play_btn: 'PLAY', play_btn_sub: 'START TRACK',
+        filter_placeholder: 'Search songs, artists...', online_search_placeholder: 'Song title, artist or ID...',
+        tab_all: 'ALL', tab_local: 'LOCAL', tab_downloaded: 'DOWNLOADED', tab_fav: 'FAVORITES',
+        back_menu: 'Menu', new_chart_btn: '+ New Chart',
+        editor_saved_hint: 'Your created and saved charts:',
         new_chart_title: 'New Chart', chart_name_lbl: 'Chart Name',
         music_lbl: 'Audio (MP3 / OGG / WAV)', bg_media_lbl: 'Background (Image or Video, optional)',
         create_open_editor: 'Create & Open Editor', save_btn: 'Save',
-        settings_title: 'SETTINGS // CONFIGURATION', lang_lbl: 'Language',
+        settings_title: 'SETTINGS', lang_lbl: 'Language',
         account_lbl: 'Account Name (Chart Author)', dim_lbl: 'Background Dim',
         speed_lbl: 'Note Speed', music_vol_lbl: 'Music Volume',
-        sfx_vol_lbl: 'Hit Sound Volume (SFX)', offset_lbl: 'Audio Offset',
+        sfx_vol_lbl: 'Hit Sound Volume', offset_lbl: 'Audio Offset',
         rbt_files_lbl: 'Chart Archives (.rbt)', load_rbt: 'Import .rbt', export_rbt: 'Export .rbt',
-        skip_intro: 'Skip Intro', auto_play_lbl: 'Auto Play (Bot)', auto_play_hint: 'Not counted toward score/stats', fullscreen_lbl: 'Fullscreen Mode', fullscreen_hint: 'Expand game to full screen', fs_enter: 'Enable', fs_exit: 'Exit', done_btn: 'Done', pause_title: 'Paused', resume_btn: 'Resume',
-        restart_btn: 'Restart', settings_btn_short: 'Settings', back_menu_plain: 'Main Menu'
+        skip_intro: 'Skip Intro', auto_play_lbl: 'Auto Play (Bot)', auto_play_hint: 'Not counted toward records',
+        done_btn: 'Done', pause_title: 'Paused', resume_btn: 'Resume',
+        restart_btn: 'Restart', settings_btn_short: 'Settings', back_menu_plain: 'Main Menu',
+        story_header: 'STORY // EPISODES', ranking_header: 'RANKING // LEADERBOARDS',
+        ed_scroll: 'Scroll', ed_tap: 'Tap', ed_long: 'Hold', ed_chain: 'Curve', ed_mash: 'Star', ed_flick: 'Flick', ed_erase: 'Delete', ed_dir_lbl: 'Direction:',
+        res_subtitle: 'SONG RESULTS', res_score_lbl: 'SCORE', res_acc_lbl: 'ACCURACY',
+        res_retry: 'RETRY', res_retry_sub: 'PLAY AGAIN', res_next: 'NEXT', res_next_sub: 'CONTINUE',
+        stage_clear: 'STAGE CLEAR', auto_unranked: 'AUTO PLAY • UNRANKED',
+        nothing_found: 'Nothing found', notes_unit: 'notes', open_btn: 'Open',
+        auto_on: 'AUTO: ON', auto_off: 'AUTO: OFF', artist_lbl: 'Artist'
       },
       ja: {
-        menu_play: 'PLAY', menu_play_sub: '楽曲プレイ / SELECT MUSIC',
-        menu_editor: 'CHART EDITOR', menu_editor_sub: '譜面エディタ / CREATE & EDIT',
-        menu_story: 'STORY', menu_story_sub: 'ストーリー / EPISODES',
-        menu_ranking: 'RANKING', menu_ranking_sub: 'ランキング / LEADERBOARDS',
-        menu_settings: 'SETTINGS', menu_settings_sub: '設定 / CONFIGURATION',
-        select_track: 'SELECT TRACK', search_charts_btn: '譜面検索',
-        search_charts_title: '譜面検索', back_to_tracks: '← 楽曲一覧へ',
-        find_btn: '検索', mirror_label: 'ソース:', play_btn: '▶ PLAY',
-        back_menu: '← メニュー', new_chart_btn: '+ 新規譜面',
-        editor_saved_hint: '作成・保存された譜面 (IndexedDB):',
+        menu_play: 'プレイ', menu_play_sub: '楽曲選択',
+        menu_editor: '譜面エディタ', menu_editor_sub: '作成と編集',
+        menu_story: 'ストーリー', menu_story_sub: 'エピソード',
+        menu_ranking: 'ランキング', menu_ranking_sub: 'リーダーボード',
+        menu_settings: '設定', menu_settings_sub: 'ゲーム設定',
+        select_track: '楽曲選択', select_track_sub: 'ミュージックライブラリ',
+        search_charts_btn: '譜面検索', search_charts_sub: 'オンライン譜面',
+        search_charts_title: '譜面検索', back_to_tracks: '戻る',
+        find_btn: '検索', play_btn: 'スタート', play_btn_sub: '楽曲を開始',
+        filter_placeholder: '曲名・アーティストを検索...', online_search_placeholder: '曲名・アーティスト・IDを入力...',
+        tab_all: 'すべて', tab_local: 'ローカル', tab_downloaded: '保存済み', tab_fav: 'お気に入り',
+        back_menu: 'メニュー', new_chart_btn: '+ 新規譜面',
+        editor_saved_hint: '作成・保存した譜面一覧:',
         new_chart_title: '新規譜面', chart_name_lbl: '譜面名',
-        music_lbl: '音楽 (MP3 / OGG / WAV)', bg_media_lbl: '背景 (画像または動画、任意)',
+        music_lbl: '音楽ファイル (MP3 / OGG / WAV)', bg_media_lbl: '背景 (画像または動画・任意)',
         create_open_editor: '作成してエディタを開く', save_btn: '保存',
-        settings_title: 'SETTINGS // 設定', lang_lbl: '言語 / Language',
+        settings_title: '設定', lang_lbl: '言語',
         account_lbl: 'アカウント名 (作成者)', dim_lbl: '背景の暗さ',
-        speed_lbl: 'ノーツ速度', music_vol_lbl: '音楽音量',
-        sfx_vol_lbl: '効果音音量 (SFX)', offset_lbl: 'オフセット (ms)',
+        speed_lbl: 'ノーツ速度', music_vol_lbl: '音楽の音量',
+        sfx_vol_lbl: '効果音の音量', offset_lbl: 'タイミング調整',
         rbt_files_lbl: '譜面ファイル (.rbt)', load_rbt: '.rbt 読込', export_rbt: '.rbt 出力',
-        skip_intro: 'イントロをスキップ', auto_play_lbl: 'オートプレイ (自動)', auto_play_hint: 'スコア・記録には反映されません', fullscreen_lbl: 'フルスクリーン', fullscreen_hint: '全画面表示に切り替え', fs_enter: '有効化', fs_exit: '終了', done_btn: '完了', pause_title: 'ポーズ', resume_btn: '再開',
-        restart_btn: 'リトライ', settings_btn_short: '設定', back_menu_plain: 'メニューへ'
+        skip_intro: 'イントロをスキップ', auto_play_lbl: 'オートプレイ (自動)', auto_play_hint: 'スコアや記録には反映されません',
+        done_btn: '完了', pause_title: 'ポーズ', resume_btn: '再開',
+        restart_btn: 'やり直す', settings_btn_short: '設定', back_menu_plain: 'メニューへ',
+        story_header: 'ストーリー // エピソード', ranking_header: 'ランキング',
+        ed_scroll: 'スクロール', ed_tap: 'タップ', ed_long: 'ホールド', ed_chain: 'カーブ', ed_mash: 'スター', ed_flick: 'フリック', ed_erase: '削除', ed_dir_lbl: '方向:',
+        res_subtitle: '楽曲リザルト', res_score_lbl: 'スコア', res_acc_lbl: '精度',
+        res_retry: 'リトライ', res_retry_sub: 'もう一度プレイ', res_next: '次へ', res_next_sub: '続ける',
+        stage_clear: 'ステージクリア', auto_unranked: 'オートプレイ • 記録対象外',
+        nothing_found: '見つかりませんでした', notes_unit: 'ノーツ', open_btn: '開く',
+        auto_on: 'オート: ON', auto_off: 'オート: OFF', artist_lbl: '作成者'
       }
     };
 
@@ -844,6 +877,23 @@
     }
 
     window.addEventListener('pointerdown', () => { if (state === 'menu' && !edPreviewPlaying) playMenuBgm(); }, { passive: true });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        pauseMenuBgm();
+        if (state === 'playing') pauseGame();
+        if (edPreviewPlaying) stopEditorPreview();
+        if (audioCtx && audioCtx.state === 'running') { try { audioCtx.suspend(); } catch (_) {} }
+      } else {
+        if (audioCtx && audioCtx.state === 'suspended') { try { audioCtx.resume(); } catch (_) {} }
+        if (state === 'menu' && !edPreviewPlaying) playMenuBgm();
+      }
+    });
+    window.addEventListener('pagehide', () => {
+      pauseMenuBgm();
+      stopMusic();
+      if (edPreviewPlaying) stopEditorPreview();
+      if (audioCtx && audioCtx.state === 'running') { try { audioCtx.suspend(); } catch (_) {} }
+    });
     window.addEventListener('keydown', () => { if (state === 'menu' && !edPreviewPlaying) playMenuBgm(); }, { passive: true });
 
     const BUILTIN_TRACKS = [
@@ -932,27 +982,7 @@
       if (sfxGain) sfxGain.gain.value = settings.sfxVol / 100;
       if (customAudioEl) customAudioEl.volume = Math.max(0, Math.min(1, settings.musicVol / 100));
 
-      const autoChk = document.getElementById('autoPlayCheckbox');
-      if (autoChk) autoChk.checked = Boolean(settings.autoPlay);
-      const autoBtn = document.getElementById('autoPlayToggleBtn');
-      if (autoBtn) {
-        const on = Boolean(settings.autoPlay);
-        autoBtn.textContent = on ? 'AUTO: ON' : 'AUTO: OFF';
-        autoBtn.className = on
-          ? 'px-2.5 py-1 rounded-full text-[10px] font-extrabold border transition shrink-0 bg-sky-500/25 border-sky-400 text-sky-300'
-          : 'px-2.5 py-1 rounded-full text-[10px] font-extrabold border transition shrink-0 bg-white/10 border-white/15 text-slate-300';
-      }
     }
-
-    document.getElementById('autoPlayToggleBtn').addEventListener('click', () => {
-      ensureAudio(); playSfx('ui');
-      settings.autoPlay = !settings.autoPlay;
-      saveSettings();
-    });
-    document.getElementById('autoPlayCheckbox').addEventListener('change', (e) => {
-      settings.autoPlay = e.target.checked;
-      saveSettings();
-    });
 
     function playElectricPiano(freq, duration, vol, when, withDelay = true) {
       if (!audioCtx) return;
@@ -1095,9 +1125,14 @@
         return;
       }
 
+      const fallbackChords = [[261.63, 329.63, 392.00, 493.88],[220.00, 261.63, 329.63, 392.00],[174.61, 220.00, 261.63, 349.23],[196.00, 246.94, 293.66, 392.00]];
+      const fallbackMelody = [523.25, 587.33, 659.25, 587.33, 493.88, 523.25, 440.00, 392.00];
+      const useChords = (track.chords && track.chords.length) ? track.chords : fallbackChords;
+      const useMelody = (track.melody && track.melody.length) ? track.melody : fallbackMelody;
+
       songStartTime = audioCtx.currentTime;
       pauseAccum = 0; nextBeatTime = songStartTime; beatStep = 0;
-      const halfBeat = 60 / track.bpm / 2;
+      const halfBeat = 60 / (track.bpm || 120) / 2;
 
       audioTimer = setInterval(() => {
         if (!isPlayingAudio || state !== 'playing') return;
@@ -1107,11 +1142,11 @@
           if (beatStep % 4 === 2) playSoftClap(nextBeatTime);
           if (beatStep % 2 === 1) playClosedHat(nextBeatTime);
           if (beatStep % 8 === 0) {
-            const chord = track.chords[(beatStep / 8) % track.chords.length];
+            const chord = useChords[(beatStep / 8) % useChords.length];
             chord.forEach(f => playElectricPiano(f, halfBeat * 6.5, 0.065, nextBeatTime, true));
             playElectricPiano(chord[0] * 0.5, halfBeat * 3.5, 0.14, nextBeatTime, false);
           }
-          const melFreq = track.melody[beatStep % track.melody.length];
+          const melFreq = useMelody[beatStep % useMelody.length];
           if (beatStep % 2 === 0 || beatStep % 8 === 5) playElectricPiano(melFreq, halfBeat * 1.4, 0.11, nextBeatTime, true);
           nextBeatTime += halfBeat; beatStep++;
         }
@@ -1839,7 +1874,7 @@
               <span class="text-sm font-black text-white uppercase truncate">${escapeHtml(tr.title)}</span>
               ${tr.videoBlob ? '<span class="px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 text-[8px] font-bold shrink-0">VIDEO</span>' : ''}
             </div>
-            <div class="text-[11px] text-slate-400 truncate mt-0.5">Artist: ${escapeHtml(tr.artist || 'Studio')} // BPM: ${diff.bpm || tr.bpm}</div>
+            <div class="text-[11px] text-slate-400 truncate mt-0.5">${(I18N[settings.language] || I18N.ru).artist_lbl}: ${escapeHtml(tr.artist || 'Studio')} // BPM: ${diff.bpm || tr.bpm}</div>
             <div class="flex items-center gap-1.5 mt-1.5 flex-wrap">
               ${pillsHtml}
               <button type="button" data-fav-id="${tr.id}" class="text-xs px-1 ${isFav ? 'text-amber-400' : 'text-slate-500 hover:text-amber-300'}">★</button>
@@ -2011,11 +2046,11 @@
       const badgeEl = document.getElementById('resStageBadge');
       const footerEl = document.getElementById('resFooterLine');
       if (isAutoPlay) {
-        badgeEl.textContent = settings.language === 'en' ? 'AUTO PLAY • UNRANKED' : settings.language === 'ja' ? 'AUTO PLAY • 記録対象外' : 'AUTO PLAY • НЕ В ЗАЧЁТ';
+        badgeEl.textContent = (I18N[settings.language] || I18N.ru).auto_unranked;
         badgeEl.className = 'px-2.5 py-1 rounded-md bg-sky-500/20 border border-sky-400/40 text-sky-300 text-[10px] font-black tracking-wider';
         footerEl.textContent = 'WAXBEAT RESULTS // AUTO PLAY (NOT RECORDED)';
       } else {
-        badgeEl.textContent = 'STAGE CLEAR';
+        badgeEl.textContent = (I18N[settings.language] || I18N.ru).stage_clear;
         badgeEl.className = 'px-2.5 py-1 rounded-md bg-amber-100 text-amber-900 text-[10px] font-black tracking-wider';
         footerEl.textContent = 'WAXBEAT RESULTS // VER 1.2.0 // RECORD UPDATED!';
         const scoreKey = currentDiff ? `${currentTrack.id}_${currentDiff.version}` : currentTrack.id;
@@ -2114,6 +2149,7 @@
       if (state !== 'playing') return;
       const { x, y, w, h } = getLocalCoords(e);
       if (x < 70 && y < 70) { pauseGame(); return; }
+      if (isAutoPlay) return;
       const { px, pw } = getPlayfieldBounds(w), now = getSongTime(), xNorm = (x - px) / pw;
       const pInfo = { x, y, startX: x, startY: y, noteId: null };
       activePointers.set(e.pointerId, pInfo);
@@ -2395,7 +2431,7 @@
       ctx.fillText(`${currentTrack.title} • ${bpm} BPM`, w - 18, 54);
       if (isAutoPlay) {
         ctx.textAlign = 'center'; ctx.fillStyle = '#38BDF8'; ctx.font = '800 11px Inter, sans-serif';
-        ctx.fillText('AUTO PLAY • НЕ В ЗАЧЁТ', w / 2, 24);
+        ctx.fillText((I18N[settings.language] || I18N.ru).auto_unranked, w / 2, 24);
       }
 
       // End cleanly when all notes are finished AND music finishes (or 1.5s after last note if no custom audio)
@@ -2611,17 +2647,37 @@
 
     async function saveEditorChart() {
       if (!edChart) return;
-      const lastEnd = edChart.notes.length > 0 ? Math.max(...edChart.notes.map(n => n.endTime || n.time)) : 30;
+      const savedNotes = edChart.notes.map((n, idx) => ({
+        ...n,
+        id: idx,
+        points: n.points ? n.points.map(p => ({ ...p })) : undefined,
+        state: 'pending',
+        pointerId: null,
+        lastTick: 0,
+        mashCount: 0
+      }));
+      const lastEnd = savedNotes.length > 0 ? Math.max(...savedNotes.map(n => n.endTime || n.time)) : 30;
       const dur = Math.max(edChart.duration || 45, Math.ceil(lastEnd + 2));
       const record = {
         id: edChart.id, isCustom: true, isEditorChart: true, sourceType: 'local',
         title: edChart.title, artist: settings.accountName || 'USER_41029', bpm: edChart.bpm, duration: dur,
-        audioBlob: edChart.audioBlob || null, bgBlob: edChart.bgBlob || null, videoBlob: edChart.videoBlob || null, addedAt: edChart.addedAt || Date.now(),
-        diffs: [{ version: 'CUSTOM', bpm: edChart.bpm, bpmOffsetSec: 0, duration: dur, lastNoteEnd: lastEnd, noteCount: edChart.notes.length, notes: edChart.notes.map((n, idx) => ({ ...n, id: idx, state: 'pending' })) }]
+        audioBlob: edChart.audioBlob || null, bgBlob: edChart.bgBlob || null, videoBlob: edChart.videoBlob || null,
+        addedAt: edChart.addedAt || Date.now(),
+        diffs: [{ version: 'CUSTOM', bpm: edChart.bpm, bpmOffsetSec: 0, duration: dur, lastNoteEnd: lastEnd, noteCount: savedNotes.length, notes: savedNotes }]
       };
-      await idbSaveChart(record); await refreshLibrary();
-      document.getElementById('edSaveBtn').textContent = '✓';
-      setTimeout(() => { document.getElementById('edSaveBtn').textContent = I18N[settings.language]?.save_btn || 'Сохранить'; }, 1500);
+      const existIdx = customTracks.findIndex(t => t.id === record.id);
+      if (existIdx >= 0) customTracks[existIdx] = record; else customTracks.unshift(record);
+      allTracks = [...customTracks, ...BUILTIN_TRACKS];
+      const selIdx = allTracks.findIndex(t => t.id === record.id);
+      if (selIdx >= 0) { selectedTrackIdx = selIdx; selectedDiffIdx = 0; }
+      renderTrackMenu();
+      renderEditorChartList();
+
+      try {
+        await idbSaveChart(record);
+      } catch (_) {}
+      document.getElementById('edSaveBtn').textContent = 'OK';
+      setTimeout(() => { document.getElementById('edSaveBtn').textContent = (I18N[settings.language] || I18N.ru).save_btn; }, 1400);
     }
 
     // ==================== UI & I18N WIRING ====================
@@ -2631,10 +2687,17 @@
         const k = el.getAttribute('data-i18n');
         if (dict[k]) el.textContent = dict[k];
       });
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const k = el.getAttribute('data-i18n-placeholder');
+        if (dict[k]) el.setAttribute('placeholder', dict[k]);
+      });
+      document.querySelectorAll('.lang-choice-btn').forEach(btn => {
+        const active = btn.dataset.langBtn === (settings.language || 'ru');
+        btn.className = `lang-choice-btn py-2 rounded-xl text-xs font-extrabold border transition ${active ? 'bg-amber-500 text-slate-950 border-amber-400' : 'bg-[#121417] text-slate-300 border-white/15 hover:bg-white/10'}`;
+      });
     }
 
     function applySettingsToUI() {
-      document.getElementById('languageSelect').value = settings.language || 'ru';
       applyLanguage();
       document.getElementById('accountNameInput').value = settings.accountName || 'USER_41029';
       document.getElementById('profileNameDisplay').textContent = settings.accountName || 'USER_41029';
@@ -2658,7 +2721,29 @@
       if (musicGain) musicGain.gain.value = settings.musicVol / 100;
       if (sfxGain) sfxGain.gain.value = settings.sfxVol / 100;
       if (customAudioEl) customAudioEl.volume = Math.max(0, Math.min(1, settings.musicVol / 100));
+
+      const autoChk = document.getElementById('autoPlayCheckbox');
+      if (autoChk) autoChk.checked = Boolean(settings.autoPlay);
+      const autoBtn = document.getElementById('autoPlayToggleBtn');
+      if (autoBtn) {
+        const on = Boolean(settings.autoPlay);
+        const dLang = I18N[settings.language] || I18N.ru;
+        autoBtn.textContent = on ? (dLang.auto_on || 'AUTO: ON') : (dLang.auto_off || 'AUTO: OFF');
+        autoBtn.className = on
+          ? 'px-2.5 py-1 rounded-full text-[10px] font-extrabold border transition shrink-0 bg-sky-500/25 border-sky-400 text-sky-300'
+          : 'px-2.5 py-1 rounded-full text-[10px] font-extrabold border transition shrink-0 bg-white/10 border-white/15 text-slate-300';
+      }
     }
+
+    document.getElementById('autoPlayToggleBtn').addEventListener('click', () => {
+      ensureAudio(); playSfx('ui');
+      settings.autoPlay = !settings.autoPlay;
+      saveSettings();
+    });
+    document.getElementById('autoPlayCheckbox').addEventListener('change', (e) => {
+      settings.autoPlay = e.target.checked;
+      saveSettings();
+    });
 
     document.getElementById('menuPlayBtn').addEventListener('click', () => { ensureAudio(); playSfx('ui'); hideScreen(menuOverlay); showScreen(playSelectOverlay); });
     document.getElementById('playBackMenuBtn').addEventListener('click', () => { hideScreen(playSelectOverlay); showScreen(menuOverlay); });
@@ -2723,7 +2808,15 @@
     document.getElementById('closeSettingsBtn').addEventListener('click', () => hideScreen(settingsOverlay));
     document.getElementById('saveSettingsBtn').addEventListener('click', () => hideScreen(settingsOverlay));
 
-    document.getElementById('languageSelect').addEventListener('change', (e) => { settings.language = e.target.value; saveSettings(); });
+    document.querySelectorAll('.lang-choice-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        ensureAudio(); playSfx('ui');
+        settings.language = btn.dataset.langBtn;
+        saveSettings();
+        renderTrackMenu();
+        renderEditorChartList();
+      });
+    });
     document.getElementById('accountNameInput').addEventListener('input', (e) => { settings.accountName = e.target.value.trim() || 'USER_41029'; saveSettings(); });
     document.getElementById('dimSlider').addEventListener('input', (e) => { settings.bgDim = parseInt(e.target.value, 10); saveSettings(); });
     document.getElementById('speedSlider').addEventListener('input', (e) => { settings.noteSpeed = parseFloat(e.target.value); saveSettings(); });
@@ -2755,10 +2848,14 @@
     document.getElementById('createChartConfirmBtn').addEventListener('click', async () => {
       const title = document.getElementById('newChartTitle').value.trim() || 'Custom Chart';
       const bpm = Math.max(40, Math.min(350, parseFloat(document.getElementById('newChartBpm').value) || 128));
-      const audioFile = document.getElementById('newChartAudio').files[0] || null;
-      const mediaFile = document.getElementById('newChartMedia').files[0] || null;
+      const rawAudio = document.getElementById('newChartAudio').files[0] || null;
+      const rawMedia = document.getElementById('newChartMedia').files[0] || null;
+      const audioFile = rawAudio ? new Blob([await rawAudio.arrayBuffer()], { type: rawAudio.type || 'audio/mpeg' }) : null;
       let bgBlob = null, videoBlob = null;
-      if (mediaFile) { if ((mediaFile.type || '').startsWith('video/')) videoBlob = mediaFile; else bgBlob = mediaFile; }
+      if (rawMedia) {
+        const mBlob = new Blob([await rawMedia.arrayBuffer()], { type: rawMedia.type || 'image/jpeg' });
+        if ((rawMedia.type || '').startsWith('video/')) videoBlob = mBlob; else bgBlob = mBlob;
+      }
       const realDur = await getAudioBlobDuration(audioFile);
       const dur = Math.max(45, Math.ceil(realDur || 60));
       const record = {
@@ -2770,7 +2867,7 @@
       hideScreen(document.getElementById('newChartModal')); openChartInEditor(record);
     });
 
-    document.getElementById('edBackBtn').addEventListener('click', () => { stopEditorPreview(); hideScreen(editorWorkspace); showScreen(editorListOverlay); renderEditorChartList(); });
+    document.getElementById('edBackBtn').addEventListener('click', async () => { stopEditorPreview(); await saveEditorChart(); hideScreen(editorWorkspace); showScreen(editorListOverlay); renderEditorChartList(); });
     document.getElementById('edPreviewBtn').addEventListener('click', () => { if (edPreviewPlaying) stopEditorPreview(); else startEditorPreview(); });
     document.getElementById('edSaveBtn').addEventListener('click', saveEditorChart);
     document.getElementById('edExportRbtBtn').addEventListener('click', async () => { await saveEditorChart(); openExportRbtModal(edChart); });
